@@ -21,7 +21,7 @@ The repository contains research scripts developed for the original study. It's 
 | [prot_transl.py] (prot_transl.py) | Nucleotide to protein sequence translation | 
 | [run_transl.sh] (run_transl.sh) | Automate protein translation analysis |
 | [genbank_refs/] (genbank_refs/) | GenBank reference files used |
-| --- | --- | 
+
 
 
 
