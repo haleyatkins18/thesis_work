@@ -10,7 +10,9 @@ This project aims to understand how temperate bacteriophages change over the cou
 
 ### Repository contents
 The repository contains research scripts developed for the original study. It's main analysis components include: 
+
 | File | Description |
+| --- | --- | 
 | [all_breseq_pipeline.py] (all breseq pipeline.py) | Automated batch variant analysis using breseq |
 | [fix_contigs_109.py] (fix_contigs_109.py) | Study-specific contig processing |
 | [heatmap_annotations_all.py] (heatmap_annotations_all.py) | Annotated mutation heatmaps |
